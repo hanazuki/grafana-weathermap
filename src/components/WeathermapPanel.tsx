@@ -9,7 +9,8 @@ import {
   type Edge,
   type FitViewOptions,
   type Node,
-  type NodeChange,
+  type OnNodeDrag,
+  type OnNodesChange,
   ReactFlow,
   ReactFlowProvider,
   useReactFlow,
@@ -198,8 +199,8 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
   );
 
   // Drag lifecycle: clear preview, context menu and pinned popup on drag start; block preview during drag
-  const onNodeDragStart = useCallback(
-    (event: React.MouseEvent, node: Node, draggedNodes: Node[]) => {
+  const onNodeDragStart = useCallback<OnNodeDrag>(
+    (event, node, draggedNodes) => {
       dragSession.current = {
         referenceId: node.id,
         origins: new Map(draggedNodes.map((n) => [n.id, { x: n.position.x, y: n.position.y }])),
@@ -415,14 +416,14 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
   );
 
   // Commit node positions to panel options on every drag position change (edit mode only)
-  const onNodesChange = useCallback(
-    (changes: NodeChange[]) => {
+  const onNodesChange = useCallback<OnNodesChange>(
+    (changes) => {
       if (!isEditing) {
         return;
       }
       const posMap = new Map<string, XYPosition>();
-      for (const change of changes) {
-        if (change.type === 'position' && change.position != null) {
+      for (const change of changes.getByType('position')) {
+        if (change.position != null) {
           posMap.set(change.id, change.position);
         }
       }
@@ -722,7 +723,7 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
           connectionLineStyle={connectionLineStyle}
           fitView={fitViewEnabled}
           fitViewOptions={fitViewOptions}
-          colorMode={theme.isLight ? 'light' : theme.isDark ? 'dark' : undefined}
+          forceColorMode={theme.isLight ? 'light' : theme.isDark ? 'dark' : undefined}
           className={cx(styles.reactFlow, isConnecting && styles.reactFlowConnecting)}
           proOptions={PRO_OPTIONS}
         >
@@ -784,7 +785,7 @@ const getStyles = (theme: GrafanaTheme2) => ({
     background: theme.colors.background.canvas,
   }),
   reactFlowConnecting: css({
-    '& .react-flow__pane': { cursor: 'no-drop !important' },
+    '& .react-flow__pane, & .react-flow__pane::before': { cursor: 'no-drop !important' },
   }),
   timestamp: css({
     position: 'absolute',
