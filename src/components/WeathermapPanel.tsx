@@ -9,6 +9,7 @@ import {
   type Edge,
   type FitViewOptions,
   type Node,
+  type OnNodeDrag,
   type OnNodesChange,
   ReactFlow,
   ReactFlowProvider,
@@ -198,8 +199,8 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
   );
 
   // Drag lifecycle: clear preview, context menu and pinned popup on drag start; block preview during drag
-  const onNodeDragStart = useCallback(
-    (event: React.MouseEvent, node: Node, draggedNodes: Node[]) => {
+  const onNodeDragStart = useCallback<OnNodeDrag>(
+    (event, node, draggedNodes) => {
       dragSession.current = {
         referenceId: node.id,
         origins: new Map(draggedNodes.map((n) => [n.id, { x: n.position.x, y: n.position.y }])),
