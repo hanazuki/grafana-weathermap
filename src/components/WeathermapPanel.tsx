@@ -723,7 +723,7 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
           connectionLineStyle={connectionLineStyle}
           fitView={fitViewEnabled}
           fitViewOptions={fitViewOptions}
-          colorMode={theme.isLight ? 'light' : theme.isDark ? 'dark' : undefined}
+          forceColorMode={theme.isLight ? 'light' : theme.isDark ? 'dark' : undefined}
           className={cx(styles.reactFlow, isConnecting && styles.reactFlowConnecting)}
           proOptions={PRO_OPTIONS}
         >
