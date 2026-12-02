@@ -22,7 +22,7 @@ workflows:
         - 'pnpm/action-setup@v6.1.1'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
-        - 'grafana/plugin-actions@build-plugin/v2.0.1'
+        - 'grafana/plugin-actions@build-plugin/v2.0.2'
 dependencies:
     'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
         ref: 'v4.2.2'
@@ -56,9 +56,9 @@ dependencies:
         commit: 'sha1-f28e40c7f34bde8b3046d885e986cb6290c5673b'
         owner_id: 44036562
         repo_id: 205262760
-    'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e':
-        ref: 'v7.0.0'
-        commit: 'sha1-b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
+    'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
     'actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903':
@@ -91,9 +91,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'grafana/plugin-actions@build-plugin/v2.0.1':
-        ref: 'build-plugin/v2.0.1'
-        commit: 'sha1-2f27a3fa1821583cb64627495d927773646c728f'
+    'grafana/plugin-actions@build-plugin/v2.0.2':
+        ref: 'build-plugin/v2.0.2'
+        commit: 'sha1-567c1dd5fdbfd9439d17dec51b056c4a2d60bd19'
         owner_id: 7195757
         repo_id: 536571509
         uses:
@@ -129,11 +129,11 @@ dependencies:
             - 'marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88'
     'grafana/plugin-actions@main':
         ref: 'main'
-        commit: 'sha1-4237582c38fd642d5917edf9f9b7c94597b56661'
+        commit: 'sha1-bdb36d9afce1f856e643390a958c2db332dcc7fa'
         owner_id: 7195757
         repo_id: 536571509
         uses:
-            - 'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
+            - 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
             - 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'
             - 'magefile/mage-action@a662bd8c29d8106879588cfff83b2faf6e6f59db'
     'grafana/plugin-actions@upload-report-artifacts/v1.0.3':
