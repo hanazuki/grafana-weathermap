@@ -9,7 +9,7 @@ import {
   type Edge,
   type FitViewOptions,
   type Node,
-  type NodeChange,
+  type OnNodesChange,
   ReactFlow,
   ReactFlowProvider,
   useReactFlow,
@@ -415,14 +415,14 @@ const WeathermapPanelContent: React.FC<PanelProps<WeathermapOptions>> = ({
   );
 
   // Commit node positions to panel options on every drag position change (edit mode only)
-  const onNodesChange = useCallback(
-    (changes: NodeChange[]) => {
+  const onNodesChange = useCallback<OnNodesChange>(
+    (changes) => {
       if (!isEditing) {
         return;
       }
       const posMap = new Map<string, XYPosition>();
-      for (const change of changes) {
-        if (change.type === 'position' && change.position != null) {
+      for (const change of changes.getByType('position')) {
+        if (change.position != null) {
           posMap.set(change.id, change.position);
         }
       }
