@@ -785,7 +785,7 @@ const getStyles = (theme: GrafanaTheme2) => ({
     background: theme.colors.background.canvas,
   }),
   reactFlowConnecting: css({
-    '& .react-flow__pane': { cursor: 'no-drop !important' },
+    '& .react-flow__pane, & .react-flow__pane::before': { cursor: 'no-drop !important' },
   }),
   timestamp: css({
     position: 'absolute',
