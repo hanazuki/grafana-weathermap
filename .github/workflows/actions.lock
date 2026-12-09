@@ -22,7 +22,7 @@ workflows:
         - 'pnpm/action-setup@v6.1.1'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
-        - 'grafana/plugin-actions@build-plugin/v2.0.2'
+        - 'grafana/plugin-actions@build-plugin/v2.0.3'
 dependencies:
     'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
         ref: 'v4.2.2'
@@ -61,6 +61,11 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
+    'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+        owner_id: 44036562
+        repo_id: 189476904
     'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1':
         ref: 'v7.1.0'
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
@@ -81,16 +86,16 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'grafana/plugin-actions@build-plugin/v2.0.2':
-        ref: 'build-plugin/v2.0.2'
-        commit: 'sha1-567c1dd5fdbfd9439d17dec51b056c4a2d60bd19'
+    'grafana/plugin-actions@build-plugin/v2.0.3':
+        ref: 'build-plugin/v2.0.3'
+        commit: 'sha1-6b74d14679f623ae4574fc42419e7407d5a4fc16'
         owner_id: 7195757
         repo_id: 536571509
         uses:
             - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
             - 'grafana/plugin-actions@main'
             - 'janheinrichmerker/action-github-changelog-generator@e60b5a2bd9fcd88dadf6345ff8327863fb8b490f'
-            - 'softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
+            - 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
     'grafana/plugin-actions@bundle-size/v1.1.2':
         ref: 'bundle-size/v1.1.2'
         commit: 'sha1-dfa9631cf7a2077d75d1d374935813156a770419'
@@ -119,12 +124,12 @@ dependencies:
             - 'marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88'
     'grafana/plugin-actions@main':
         ref: 'main'
-        commit: 'sha1-bdb36d9afce1f856e643390a958c2db332dcc7fa'
+        commit: 'sha1-5f319b27f9d438282ce34ec9a168d7d5b8efca0f'
         owner_id: 7195757
         repo_id: 536571509
         uses:
             - 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
-            - 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'
+            - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
             - 'magefile/mage-action@a662bd8c29d8106879588cfff83b2faf6e6f59db'
     'grafana/plugin-actions@upload-report-artifacts/v1.0.3':
         ref: 'upload-report-artifacts/v1.0.3'
@@ -163,8 +168,8 @@ dependencies:
         commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'
         owner_id: 21320719
         repo_id: 262289747
-    'softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3':
-        ref: 'v3.0.4'
-        commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
+    'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60':
+        ref: 'v3.0.5'
+        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
         owner_id: 2242
         repo_id: 204253808
