@@ -227,8 +227,8 @@ importers:
         specifier: ^1.65.1
         version: 1.65.1
       '@rspack/cli':
-        specifier: ^2.2.0
-        version: 2.3.2(@rspack/core@2.3.6(@swc/helpers@0.5.24))
+        specifier: ^2.3.6
+        version: 2.3.6(@rspack/core@2.3.6(@swc/helpers@0.5.24))
       '@rspack/core':
         specifier: ^2.3.6
         version: 2.3.6(@swc/helpers@0.5.24)
@@ -1636,8 +1636,8 @@ packages:
   '@rspack/binding@2.3.6':
     resolution: {integrity: sha512-pcchxwXZsDy+p0USEqNusOjAESGF52r8Jc5vZRuXQVdvfsxV9N42KTCzkUZhkOW+vWjLMyx4JsuiA7Lm2hKMDw==}
 
-  '@rspack/cli@2.3.2':
-    resolution: {integrity: sha512-LtM2th2PuOi17YoTLfqKlVaqzjEjQ8N6a4O6u3D7Oe6LwL+HdYrx0R3D346DsQf5xFKZElcWQfUGneOOUppUCw==}
+  '@rspack/cli@2.3.6':
+    resolution: {integrity: sha512-3HkWXbXN+URwtCQhuI9PytOPk6R/jqIk6VABVkCRbjJ/5MzRt+vDRuB4giSV89ydyVENfC07l3ioszYLVHQkLA==}
     hasBin: true
     peerDependencies:
       '@rspack/core': ^2.3.0-0
@@ -6524,7 +6524,7 @@ snapshots:
       '@rspack/binding-win32-ia32-msvc': 2.3.6
       '@rspack/binding-win32-x64-msvc': 2.3.6
 
-  '@rspack/cli@2.3.2(@rspack/core@2.3.6(@swc/helpers@0.5.24))':
+  '@rspack/cli@2.3.6(@rspack/core@2.3.6(@swc/helpers@0.5.24))':
     dependencies:
       '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
 
