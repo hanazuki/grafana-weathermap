@@ -47,7 +47,7 @@
     "rspack-plugin-virtual-module": "^1.0.0",
     "sass": "^1.108.2",
     "sass-loader": "^16.0.7",
-    "semver": "^7.7.4",
+    "semver": "^7.8.6",
     "ts-checker-rspack-plugin": "^1.7.0",
     "ts-node": "^10.9.2",
     "typescript": "7.0.2",
