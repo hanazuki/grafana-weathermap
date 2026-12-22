@@ -305,8 +305,8 @@ importers:
         specifier: ^7.8.6
         version: 7.8.6
       ts-checker-rspack-plugin:
-        specifier: ^1.7.0
-        version: 1.8.0(@rspack/core@2.3.6(@swc/helpers@0.5.24))(typescript@7.0.2)
+        specifier: ^1.9.1
+        version: 1.9.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(typescript@7.0.2)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@26.6.12)(typescript@7.0.2)
@@ -4544,8 +4544,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  ts-checker-rspack-plugin@1.8.0:
-    resolution: {integrity: sha512-Vd/i6zi1X8p/LQyfKvh2gQLbvlUyHDAjA4hPOAAo0kC1XaqKdcr4WxBaVWQpQz1kJHCUo+dnIQYOAc4hIZCbrg==}
+  ts-checker-rspack-plugin@1.9.1:
+    resolution: {integrity: sha512-dSd14PSoEjtMHzeTGENZGMcjJt1kCUbFYPn3EEPj1Z/x3cAUj2pehHVtN7dtEZvmJBjvybb/kg3TtgYR3S5Nug==}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0
       '@typescript/native-preview': ^7.0.0-0
@@ -9504,7 +9504,7 @@ snapshots:
     dependencies:
       typescript: 7.0.2
 
-  ts-checker-rspack-plugin@1.8.0(@rspack/core@2.3.6(@swc/helpers@0.5.24))(typescript@7.0.2):
+  ts-checker-rspack-plugin@1.9.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(typescript@7.0.2):
     dependencies:
       '@rspack/lite-tapable': 1.3.0
       chokidar: 4.0.3
