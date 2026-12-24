@@ -179,19 +179,19 @@ importers:
         version: 11.13.5(supports-color@8.1.1)
       '@grafana/data':
         specifier: ^13.4.0
-        version: 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+        version: 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/i18n':
         specifier: ^13.4.0
-        version: 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+        version: 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/runtime':
         specifier: ^13.4.0
-        version: 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+        version: 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/schema':
         specifier: ^13.4.0
         version: 13.4.0
       '@grafana/ui':
         specifier: ^13.4.0
-        version: 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+        version: 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@xyflow/react':
         specifier: ^13.1.0
         version: 13.1.0(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(use-sync-external-store@1.7.0(react@18.3.1))
@@ -267,10 +267,10 @@ importers:
         version: 8.18.2
       diagnostics-webpack-plugin:
         specifier: ^1.1.4
-        version: 1.1.4(@biomejs/biome@2.6.9)(eslint@10.16.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        version: 1.1.4(@biomejs/biome@2.6.9)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
       eslint:
-        specifier: ^10.16.0
-        version: 10.16.0(supports-color@8.1.1)
+        specifier: ^10.17.0
+        version: 10.17.0(supports-color@8.1.1)
       identity-obj-proxy:
         specifier: ^3.0.0
         version: 3.0.0
@@ -1936,9 +1936,6 @@ packages:
   '@types/d3@7.4.3':
     resolution: {integrity: sha512-lZXZ9ckh5R8uiFVt8ogUNf+pIrK4EsWrx2Np75WvF/eTpJ0FMHNhjXk8CKEx/+gpHbNQyJWehbFaTvqmHWB3ww==}
 
-  '@types/esrecurse@4.3.1':
-    resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
-
   '@types/estree@1.0.10':
     resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
 
@@ -2961,8 +2958,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-scope@9.1.2:
-    resolution: {integrity: sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==}
+  eslint-scope@9.1.3:
+    resolution: {integrity: sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   eslint-visitor-keys@3.4.3:
@@ -2973,8 +2970,8 @@ packages:
     resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  eslint@10.16.0:
-    resolution: {integrity: sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==}
+  eslint@10.17.0:
+    resolution: {integrity: sha512-R1P81bAAOJ6qFbOHejCVcrTNSYJkXGLeCbl5Uv6nCUmJwZ5VhCMp/69aFerVxFLe2hfD14vudMFsI9JeLmoMgQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     hasBin: true
     peerDependencies:
@@ -2995,10 +2992,6 @@ packages:
   esquery@1.7.0:
     resolution: {integrity: sha512-Ap6G0WQwcU/LHsvLwON1fAQX9Zp0A2Y6Y/cJBl9r/JbW90Zyg4/zbG6zzKa2OTALELarYHmKu0GhpM5EO+7T0g==}
     engines: {node: '>=0.10'}
-
-  esrecurse@4.3.0:
-    resolution: {integrity: sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==}
-    engines: {node: '>=4.0'}
 
   esrever@0.2.0:
     resolution: {integrity: sha512-1e9YJt6yQkyekt2BUjTky7LZWWVyC2cIpgdnsTAvMcnzXIZvlW/fTMPkxBcZoYhgih4d+EC+iw+yv9GIkz7vrw==}
@@ -5380,9 +5373,9 @@ snapshots:
 
   '@emotion/weak-memoize@0.4.0': {}
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0(supports-color@8.1.1))':
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.17.0(supports-color@8.1.1))':
     dependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.3': {}
@@ -5448,10 +5441,10 @@ snapshots:
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
 
-  '@grafana/data@13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
+  '@grafana/data@13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
       '@braintree/sanitize-url': 7.1.2
-      '@grafana/i18n': 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+      '@grafana/i18n': 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/schema': 13.4.0
       '@leeoniya/ufuzzy': 1.0.19
       '@react-hookz/web': 26.1.0(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -5501,10 +5494,10 @@ snapshots:
       ua-parser-js: 1.0.41
       web-vitals: 6.2.3
 
-  '@grafana/i18n@13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
+  '@grafana/i18n@13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
       '@formatjs/intl-durationformat': 0.13.3
-      '@typescript-eslint/utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
+      '@typescript-eslint/utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
       fast-deep-equal: 3.1.3
       i18next: 27.2.12(typescript@7.0.2)
       i18next-browser-languagedetector: 8.2.4
@@ -5528,12 +5521,12 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@grafana/runtime@13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
+  '@grafana/runtime@13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
-      '@grafana/data': 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+      '@grafana/data': 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/faro-web-sdk': 2.15.0-alpha.0
       '@grafana/schema': 13.4.0
-      '@grafana/ui': 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+      '@grafana/ui': 13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@openfeature/core': 1.12.0
       '@openfeature/localstorage-provider': 0.1.2(@openfeature/web-sdk@1.10.0(@openfeature/core@1.12.0))
       '@openfeature/ofrep-web-provider': 0.4.3(@openfeature/core@1.12.0)(@openfeature/web-sdk@1.10.0(@openfeature/core@1.12.0))
@@ -5568,7 +5561,7 @@ snapshots:
 
   '@grafana/tsconfig@2.2.0': {}
 
-  '@grafana/ui@13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
+  '@grafana/ui@13.4.0(@babel/runtime@8.1.0)(@codemirror/lint@6.9.7)(@codemirror/theme-one-dark@6.1.3)(@types/react@18.3.28)(codemirror@6.0.2)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
       '@codemirror/autocomplete': 6.20.4
       '@codemirror/lang-go': 6.0.1
@@ -5589,10 +5582,10 @@ snapshots:
       '@emotion/react': 11.14.0(@types/react@18.3.28)(react@18.3.1)(supports-color@8.1.1)
       '@emotion/serialize': 1.3.3
       '@floating-ui/react': 0.27.20(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@grafana/data': 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+      '@grafana/data': 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/e2e-selectors': 13.4.0
       '@grafana/faro-web-sdk': 2.15.0-alpha.0
-      '@grafana/i18n': 13.4.0(@types/react@18.3.28)(eslint@10.16.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
+      '@grafana/i18n': 13.4.0(@types/react@18.3.28)(eslint@10.17.0(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@grafana/react-data-grid': 7.0.0-beta.60(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@grafana/schema': 13.4.0
       '@hello-pangea/dnd': 18.0.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -6809,8 +6802,6 @@ snapshots:
       '@types/d3-transition': 3.0.9
       '@types/d3-zoom': 3.0.8
 
-  '@types/esrecurse@4.3.1': {}
-
   '@types/estree@1.0.10': {}
 
   '@types/geojson@7946.0.16': {}
@@ -6929,13 +6920,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)':
+  '@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
       '@typescript-eslint/scope-manager': 8.72.1
       '@typescript-eslint/types': 8.72.1
       '@typescript-eslint/typescript-estree': 8.72.1(supports-color@8.1.1)(typescript@7.0.2)
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 7.0.2
     transitivePeerDependencies:
       - supports-color
@@ -7688,7 +7679,7 @@ snapshots:
 
   detect-newline@3.1.0: {}
 
-  diagnostics-webpack-plugin@1.1.4(@biomejs/biome@2.6.9)(eslint@10.16.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  diagnostics-webpack-plugin@1.1.4(@biomejs/biome@2.6.9)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       jest-worker: 30.5.1
       picomatch: 4.0.4
@@ -7696,7 +7687,7 @@ snapshots:
       webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
     optionalDependencies:
       '@biomejs/biome': 2.6.9
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 7.0.2
 
   diff@4.0.4: {}
@@ -7764,20 +7755,18 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-scope@9.1.2:
+  eslint-scope@9.1.3:
     dependencies:
-      '@types/esrecurse': 4.3.1
       '@types/estree': 1.0.10
-      esrecurse: 4.3.0
       estraverse: 5.3.0
 
   eslint-visitor-keys@3.4.3: {}
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint@10.16.0(supports-color@8.1.1):
+  eslint@10.17.0(supports-color@8.1.1):
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
       '@eslint-community/regexpp': 4.12.3
       '@eslint/config-array': 0.23.7(supports-color@8.1.1)
       '@eslint/config-helpers': 0.7.0
@@ -7791,7 +7780,7 @@ snapshots:
       cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
-      eslint-scope: 9.1.2
+      eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
       esquery: 1.7.0
@@ -7819,10 +7808,6 @@ snapshots:
   esprima@4.0.1: {}
 
   esquery@1.7.0:
-    dependencies:
-      estraverse: 5.3.0
-
-  esrecurse@4.3.0:
     dependencies:
       estraverse: 5.3.0
 
