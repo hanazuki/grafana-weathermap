@@ -267,7 +267,7 @@ importers:
         version: 8.18.2
       diagnostics-webpack-plugin:
         specifier: ^1.1.4
-        version: 1.1.4(@biomejs/biome@2.6.11)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        version: 1.1.4(@biomejs/biome@2.6.11)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)))
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(supports-color@8.1.1)
@@ -300,7 +300,7 @@ importers:
         version: 1.108.2
       sass-loader:
         specifier: ^16.0.7
-        version: 16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        version: 16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)))
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -314,8 +314,8 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
       webpack:
-        specifier: ^5.113.0
-        version: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
+        specifier: ^5.114.4
+        version: 5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))
       ws:
         specifier: ^8.23.2
         version: 8.23.2
@@ -2925,8 +2925,8 @@ packages:
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
 
-  enhanced-resolve@5.27.0:
-    resolution: {integrity: sha512-Do6BB2xzlcc/odFg+XEYyneAx4T/WfywO71yw9ePS2tVfRsf7JVR4mUeELadIeHzixkzbG5DpluiEFPi2WGfYQ==}
+  enhanced-resolve@5.27.3:
+    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
   entities@6.0.1:
@@ -3673,8 +3673,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.14.0:
-    resolution: {integrity: sha512-PnvQXCJxhgH2ZVVO7Lj0sM6q8L1XGxnUvd8wVQIRwi8khMCLq5wg0Ngxe44bcuZL2FSN81RdVE7YHEVzTKsQDQ==}
+  minimizer-webpack-plugin@5.16.2:
+    resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -4260,8 +4260,8 @@ packages:
   scheduler@0.23.2:
     resolution: {integrity: sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ==}
 
-  schema-utils@4.8.3:
-    resolution: {integrity: sha512-qIfo3f+lRNqnMPgpXSKvUhsT3pY5U+ppmgGr4j8LanFP3W/Ze+xj8DY/dPb5qVu3m6qFIMyMWKVRLNKxrNhxWg==}
+  schema-utils@4.8.7:
+    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -4455,8 +4455,8 @@ packages:
   tabbable@6.5.1:
     resolution: {integrity: sha512-dMCuwDUY6Noz3zVKLefBC4wq+aJV20yc7vWmM7uTNGwtQSFF5kX7OUIUsxuVajz/bdt5Xqdah3/0NLjth+cM5A==}
 
-  tapable@2.3.4:
-    resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+  tapable@2.3.6:
+    resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
   terser@5.51.4:
@@ -4664,12 +4664,12 @@ packages:
     resolution: {integrity: sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==}
     engines: {node: '>=12'}
 
-  webpack-sources@3.7.1:
-    resolution: {integrity: sha512-mcxs7A2LsEdwsNqQburqS4QHPR2Ca3NGplUakn6J5GPQvnVZ4oD4IM4FJcT3f8AVN2e2EsjuIVxKj4rorHvyuQ==}
+  webpack-sources@3.8.1:
+    resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.113.0:
-    resolution: {integrity: sha512-q54iF0LNaAAdLEt3al9qMXC2zARvcx7LVKjHp+ExjCRkGx0M8TmawGHAXykXwofWzxhNzPTAh3kLVXvNg0El4A==}
+  webpack@5.114.4:
+    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -7679,12 +7679,12 @@ snapshots:
 
   detect-newline@3.1.0: {}
 
-  diagnostics-webpack-plugin@1.1.4(@biomejs/biome@2.6.11)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  diagnostics-webpack-plugin@1.1.4(@biomejs/biome@2.6.11)(eslint@10.17.0(supports-color@8.1.1))(typescript@7.0.2)(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       jest-worker: 30.5.1
       picomatch: 4.0.4
       tinyglobby: 0.2.17
-      webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      webpack: 5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))
     optionalDependencies:
       '@biomejs/biome': 2.6.11
       eslint: 10.17.0(supports-color@8.1.1)
@@ -7730,10 +7730,10 @@ snapshots:
 
   emoji-regex@8.0.0: {}
 
-  enhanced-resolve@5.27.0:
+  enhanced-resolve@5.27.3:
     dependencies:
       graceful-fs: 4.2.11
-      tapable: 2.3.4
+      tapable: 2.3.6
 
   entities@6.0.1: {}
 
@@ -8682,12 +8682,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.14.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  minimizer-webpack-plugin@5.16.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.3(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      schema-utils: 4.8.7(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)))
       terser: 5.51.4
-      webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      webpack: 5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))
     optionalDependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
 
@@ -9200,13 +9200,13 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  sass-loader@16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       neo-async: 2.6.2
     optionalDependencies:
       '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
       sass: 1.108.2
-      webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      webpack: 5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))
 
   sass@1.108.2:
     dependencies:
@@ -9224,14 +9224,14 @@ snapshots:
     dependencies:
       loose-envify: 1.4.0
 
-  schema-utils@4.8.3(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  schema-utils@4.8.7(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      webpack: 5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24))
 
   screenfull@5.2.0: {}
 
@@ -9413,7 +9413,7 @@ snapshots:
 
   tabbable@6.5.1: {}
 
-  tapable@2.3.4: {}
+  tapable@2.3.6: {}
 
   terser@5.51.4:
     dependencies:
@@ -9635,9 +9635,9 @@ snapshots:
 
   webidl-conversions@7.0.0: {}
 
-  webpack-sources@3.7.1: {}
+  webpack-sources@3.8.1: {}
 
-  webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)):
+  webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)):
     dependencies:
       '@types/estree': 1.0.10
       '@types/json-schema': 7.0.15
@@ -9646,15 +9646,15 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       browserslist: 4.29.5
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.0
+      enhanced-resolve: 5.27.3
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      schema-utils: 4.8.3(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      tapable: 2.3.4
+      minimizer-webpack-plugin: 5.16.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      schema-utils: 4.8.7(webpack@5.114.4(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      tapable: 2.3.6
       watchpack: 2.6.4
-      webpack-sources: 3.7.1
+      webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'

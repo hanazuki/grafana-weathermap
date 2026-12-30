@@ -51,7 +51,7 @@
     "ts-checker-rspack-plugin": "^2.0.1",
     "ts-node": "^10.9.2",
     "typescript": "7.0.2",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.4",
     "ws": "^8.23.2"
   },
   "engines": {
