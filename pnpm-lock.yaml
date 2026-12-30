@@ -296,11 +296,11 @@ importers:
         specifier: ^1.0.0
         version: 1.0.1
       sass:
-        specifier: ^1.108.2
-        version: 1.108.2
+        specifier: ^1.109.0
+        version: 1.109.0
       sass-loader:
         specifier: ^16.0.7
-        version: 16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        version: 16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.109.0)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24)))
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -4248,8 +4248,8 @@ packages:
       webpack:
         optional: true
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -9200,15 +9200,15 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.108.2)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
+  sass-loader@16.0.7(@rspack/core@2.3.6(@swc/helpers@0.5.24))(sass@1.109.0)(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))):
     dependencies:
       neo-async: 2.6.2
     optionalDependencies:
       '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
-      sass: 1.108.2
+      sass: 1.109.0
       webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))
 
-  sass@1.108.2:
+  sass@1.109.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
